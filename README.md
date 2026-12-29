@@ -1,4 +1,4 @@
-# Full Quality Ad Blocker for Twitch: website and privacy policy
+# KeepStream: website and privacy policy
 
 Published with GitHub Pages:
 
