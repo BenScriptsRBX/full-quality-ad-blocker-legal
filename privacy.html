@@ -11,40 +11,34 @@
 <body>
 <header><div class="in">
 <svg viewBox="0 0 128 128" role="img" aria-label="Shield with a play sign"><path d="M64 9 L112 25 V62 C112 91 91 110 64 120 C37 110 16 91 16 62 V25 Z" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M51 40 L51 86 L89 63 Z" fill="#5b21b6" stroke="#5b21b6" stroke-width="8" stroke-linejoin="round"/></svg>
-<div><h1>Privacy policy</h1><p><a href="./">KeepStream: Ad Blocker for Twitch</a><br>In effect since 28 December 2026</p></div>
+<div><h1>Privacy policy</h1><p><a href="./">KeepStream: Ad Blocker for Twitch</a><br>Updated 29 December 2026 for version 1.2.0</p></div>
 </div></header>
 <main class="in">
-<p class="lead">The developer gets no data about you. The extension has no servers, accounts, analytics or ads of its own. It works in your browser and talks only to Twitch.</p>
-
+<p class="lead">KeepStream processes playback information in your browser and requests video from Twitch. The extension sends no sign-in information, viewing activity or settings to the developer. It has no separate account, advertising or analytics service.</p>
 <dl>
-<div><dt>Stays in your browser</dt><dd>Four settings: blocking on or off, best quality on or off, the channels where you allow ads, and whether 360p may be used.</dd></div>
-<div><dt>Goes to Twitch</dt><dd>Requests for the stream you're watching, with the sign-in details the Twitch page already sends there.</dd></div>
-<div><dt>Goes to the developer</dt><dd>Nothing.</dd></div>
+<div><dt>Saved on your device</dt><dd>Ad blocking, best quality, the “Keep playing through ads” buffer and the channels where you allow ads.</dd></div>
+<div><dt>Sent to Twitch</dt><dd>Playback requests for the channel or recording, including existing Twitch sign-in, device and session details when needed.</dd></div>
+<div><dt>Sent to the developer</dt><dd>The extension sends no viewer data to the developer.</dd></div>
 </dl>
-
-<h2>What the extension uses, and why</h2>
+<h2>What KeepStream uses and why</h2>
+<p>KeepStream runs on www.twitch.tv and player.twitch.tv, including Twitch player frames embedded on other sites. It does not read the surrounding site, your chat messages or your browser’s history.</p>
 <table>
-<thead><tr><th scope="col">Data</th><th scope="col">What it's for</th><th scope="col">Where it goes</th><th scope="col">How long it's kept</th></tr></thead>
+<thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Where it goes</th><th scope="col">How long KeepStream keeps it</th></tr></thead>
 <tbody>
-<tr><th scope="row">Your Twitch sign-in</th><td data-l="What it's for">The Twitch page sends sign-in, device and session details with its own requests to Twitch. The extension reuses them to ask Twitch for the stream and its recording on your behalf.</td><td data-l="Where it goes">Only to gql.twitch.tv, over an encrypted connection</td><td data-l="How long it's kept">While the tab is open, in memory only</td></tr>
-<tr><th scope="row">The stream you're watching</th><td data-l="What it's for">The channel's name, Twitch's video playlists and the video itself. This is how the extension finds an ad, puts the stream in its place and picks the best quality.</td><td data-l="Where it goes">Only to Twitch's own servers, to request the video</td><td data-l="How long it's kept">While the tab is open, in memory only</td></tr>
-<tr><th scope="row">Your settings</th><td data-l="What it's for">To remember whether blocking is on, whether the best quality is always used, the channels where you allow ads, and whether 360p may be used when nothing else is left.</td><td data-l="Where it goes">Nowhere, they stay on your device</td><td data-l="How long it's kept">Until you change them or remove the extension</td></tr>
+<tr><th scope="row">Twitch identifiers and authentication</th><td data-l="Purpose">KeepStream reads authorization, device and session identifiers and related client headers from Twitch’s existing requests to ask for playback as the same viewer. It does not ask for your password.</td><td data-l="Where it goes">The player uses these headers with Twitch’s API at gql.twitch.tv over HTTPS. Twitch’s playback tokens go to its video services.</td><td data-l="Retention">In memory for the page or player session. The extension does not save them in its settings.</td></tr>
+<tr><th scope="row">Channel and video content</th><td data-l="Purpose">Channel names, playlist URLs, recordings and video segments let KeepStream detect ad breaks, request matching video and select a supported quality.</td><td data-l="Where it goes">Twitch and its video delivery servers, including usher.ttvnw.net, to request playback.</td><td data-l="Retention">In memory during playback. Channel names you choose to allow are saved as preferences.</td></tr>
+<tr><th scope="row">Playback activity</th><td data-l="Purpose">The extension monitors Twitch player requests, pauses, seeking, buffer level and playback position to adjust the delay and show ad status in the popup.</td><td data-l="Where it goes">Processed in the browser. The player requests the video it needs from Twitch.</td><td data-l="Retention">In memory during the page or player session. KeepStream does not maintain a viewing log.</td></tr>
+<tr><th scope="row">Preferences</th><td data-l="Purpose">The popup remembers ad blocking, best quality, the optional playback buffer and channel exceptions.</td><td data-l="Where it goes">Stored in local extension storage and made available to the playback scripts on Twitch pages.</td><td data-l="Retention">Until you change the settings or remove KeepStream.</td></tr>
 </tbody>
 </table>
-
-<h2>Where it runs</h2>
-<p>Only on www.twitch.tv and player.twitch.tv. It has no access to other sites, and it doesn't read your chat or messages.</p>
-
-<h2>Sharing</h2>
-<p>None of this data is sold, passed to anyone but Twitch, or used for advertising, profiling or credit checks. What Twitch does with the requests it receives is covered by <a href="https://www.twitch.tv/p/en/legal/privacy-notice/">Twitch's privacy notice</a>.</p>
-<p>The extension's use of this data complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
-
+<h2>Sharing and limited use</h2>
+<p>KeepStream uses this information only to provide its playback features. The developer does not sell it, transfer it for unrelated purposes, or use it for advertising, profiling, credit decisions or lending. <a href="https://www.twitch.tv/p/en/legal/privacy-notice/">Twitch’s privacy notice</a> describes how Twitch handles requests it receives.</p>
+<p>KeepStream’s use of this data complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
 <h2>Your choices</h2>
-<p>You can turn blocking off at any time in the extension's popup, for one channel or altogether. Removing the extension from your browser deletes its settings.</p>
-
+<p>Use the popup to change quality and buffering, allow ads on a particular channel or turn blocking off. Reload the stream if prompted. To stop all KeepStream scripts, disable or remove the extension and reload any open Twitch tabs. Removing the extension clears its saved settings.</p>
 <h2>Changes and questions</h2>
-<p>If the extension ever starts to use data differently, this page will say so first, with a new date. For questions, use the contact address on the extension's store page.</p>
+<p>We will update this page and its date if data practices change. For help, see <a href="./#support">KeepStream support</a> or use the developer contact on the Chrome Web Store listing. Please leave passwords, cookies and sign-in tokens out of support requests.</p>
 </main>
-<footer><div class="in">Not affiliated with, endorsed or sponsored by Twitch.</div></footer>
+<footer><div class="in">KeepStream is independent and is not affiliated with, endorsed by or sponsored by Twitch.</div></footer>
 </body>
 </html>

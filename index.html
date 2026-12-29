@@ -4,24 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KeepStream: Ad Blocker for Twitch</title>
-<meta name="description" content="A browser extension that shows Twitch streams without the ads, always in the best quality.">
+<meta name="description" content="Block Twitch live stream ads, choose a playback buffer and allow ads on individual channels with KeepStream.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="in">
 <svg viewBox="0 0 128 128" role="img" aria-label="Shield with a play sign"><path d="M64 9 L112 25 V62 C112 91 91 110 64 120 C37 110 16 91 16 62 V25 Z" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M51 40 L51 86 L89 63 Z" fill="#5b21b6" stroke="#5b21b6" stroke-width="8" stroke-linejoin="round"/></svg>
-<div><h1>KeepStream</h1><p>Ad blocker for Twitch, for Chrome and Edge</p></div>
+<div><h1>KeepStream</h1><p>Ad blocker for Twitch on Chrome and Edge</p></div>
 </div></header>
 <main class="in">
-<p class="lead">Watch Twitch streams without the ads, always in the best quality.</p>
-<img src="picture.png" width="1280" height="800" alt="A stream playing while the extension's popup says: Ad break, 1:24 left. You see the stream instead.">
+<p class="lead">KeepStream blocks ads in Twitch live streams. It looks for the same moment in another Twitch feed or the channel’s recording so you can keep watching at the highest available quality.</p>
+<img src="picture.png?v=1.2.0" width="1280" height="800" alt="Example of KeepStream showing an ad break in progress, best quality and the playback buffer enabled, and an option to allow ads on the current channel.">
 <dl>
-<div><dt>During an ad</dt><dd>Most of the time, the stream simply goes on. If there is no other source, you get a short pause or a note, not the ad.</dd></div>
-<div><dt>Picture</dt><dd>Every stream begins in the best quality Twitch offers you. The extension checks it every second.</dd></div>
-<div><dt>Your data</dt><dd>The developer gets none of it. Read the <a href="privacy.html">privacy policy</a>.</dd></div>
+<div><dt>During an ad</dt><dd>Open the purple shield to see the channel and ad status. If no matching video is available, playback may pause and a message will appear on the player.</dd></div>
+<div><dt>Playback delay</dt><dd>By default, KeepStream plays about 15 seconds behind live. This buffer helps reduce interruptions. Chat may be ahead of the video.</dd></div>
+<div><dt>Your data</dt><dd>Your preferences stay in your browser. KeepStream uses Twitch’s session details to request video from Twitch. Read the <a href="privacy.html">privacy policy</a>.</dd></div>
 </dl>
+<h2 id="support">KeepStream support</h2>
+<p>Open a public live channel on Twitch and click the purple shield in your browser’s Extensions menu. If you installed KeepStream while the stream was open, reload the page first. After a settings change, click <strong>Reload</strong> if the popup prompts you.</p>
+<p><strong>Chat is ahead of the video.</strong> Turn off <strong>Keep playing through ads</strong> to stay closer to live. You may see more pauses during ad breaks.</p>
+<p><strong>The video keeps buffering.</strong> Turn off <strong>Always use the best quality</strong>, reload and try Auto or a lower resolution in Twitch’s player.</p>
+<p><strong>Ads still play.</strong> Check that <strong>Block ads on Twitch</strong> is on and that you haven’t allowed ads on this channel. Disable other Twitch ad blockers and reload. Changes to Twitch can affect blocking. Sponsorships included in the broadcast will still play.</p>
+<p><strong>Want to support a streamer?</strong> Turn on <strong>Allow ads on</strong> for that channel. Other channels keep their existing settings.</p>
+<p>If you still need help, use the developer contact on KeepStream’s Chrome Web Store listing. Include your browser version, KeepStream version and the message shown in the popup. Keep passwords, cookies and sign-in tokens private.</p>
 </main>
-<footer><div class="in">Not affiliated with, endorsed or sponsored by Twitch.</div></footer>
+<footer><div class="in">KeepStream is independent and is not affiliated with, endorsed by or sponsored by Twitch.</div></footer>
 </body>
 </html>
